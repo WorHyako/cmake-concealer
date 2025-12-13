@@ -1,0 +1,8 @@
+{
+  "name": "dom",
+  "dependencies": {
+    "public": [
+      "Foo::bar"
+    ]
+  }
+}

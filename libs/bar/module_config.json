@@ -1,0 +1,20 @@
+{
+  "name": "bar",
+  "type": "module",
+  "source files": [
+    "src/bar_src.cpp"
+  ],
+  "include dirs": {
+    "public": [
+      "include"
+    ],
+    "private": [
+      "src"
+    ]
+  },
+  "dependencies": {
+    "public": [
+      "Foo::dom"
+    ]
+  }
+}

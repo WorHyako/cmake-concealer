@@ -1,0 +1,14 @@
+{
+  "name": "foo",
+  "source files": [
+    "src/foo_src.cpp"
+  ],
+  "include dirs": {
+    "public": [
+      "include"
+    ],
+    "private": [
+      "src"
+    ]
+  }
+}
